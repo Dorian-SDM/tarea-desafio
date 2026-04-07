@@ -1,0 +1,10 @@
+.hero h1 {
+  color: #b22222; /* rojo intenso */
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  color: #f0f0f0;
+  font-size: 1.2rem;
+}

@@ -1,0 +1,144 @@
+/* Fondo general */
+body {
+  background-color: #111111; /* negro */
+  font-family: 'Arial Black', sans-serif;
+  margin: 0;
+  color: #f0f0f0; /* gris claro */
+}
+
+/* Encabezado */
+header {
+  background-color: #000000; /* negro sólido */
+  color: #f0f0f0;
+  text-align: center;
+  padding: 1rem;
+  border-bottom: 4px solid #b22222; /* rojo intenso */
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+.slogan {
+  font-style: italic;
+  margin-bottom: 1rem;
+  color: #b22222; /* rojo intenso */
+}
+
+/* Menú */
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: #f0f0f0;
+  text-decoration: none;
+  font-weight: bold;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+nav a:hover {
+  transform: scale(1.2);
+  color: #b22222;
+}
+
+/* Hero */
+.hero {
+  background: url('banner.jpg') center/cover no-repeat;
+  text-align: center;
+  color: #ffffff;
+  padding: 6rem 1rem;
+}
+
+.hero h2 {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+}
+
+/* Botón */
+.cta {
+  background-color: #b22222; /* rojo intenso */
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cta:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px #b22222;
+}
+
+/* Secciones */
+section {
+  padding: 2rem;
+  text-align: center;
+}
+
+section h2 {
+  color: #b22222;
+  margin-bottom: 1rem;
+  font-size: 1.6rem;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  margin: 0.5rem 0;
+  font-size: 1.1rem;
+}
+
+/* Footer */
+footer {
+  background-color: #000000;
+  color: #f0f0f0;
+  text-align: center;
+  padding: 1rem;
+  border-top: 4px solid #b22222;
+}
+
+.hero h1 {
+  color: #b22222; /* rojo intenso */
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  color: #f0f0f0;
+  font-size: 1.2rem;
+}
+
+.galeria {
+  text-align: center;
+  padding: 2rem;
+}
+
+.imagenes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.imagenes img {
+  width: 250px;
+  height: auto;
+  border: 3px solid #b22222; /* rojo intenso */
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.imagenes img:hover {
+  transform: scale(1.1);
+}
